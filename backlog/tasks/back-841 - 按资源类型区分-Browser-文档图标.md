@@ -5,7 +5,7 @@ status: Done
 assignee:
   - '@hermes'
 created_date: '2026-11-27T02:12:00Z'
-updated_date: '2026-11-27T02:14:00Z'
+updated_date: '2026-12-07T02:55:00Z'
 labels: []
 dependencies:
   - BACK-840
@@ -16,6 +16,7 @@ modified_files:
   - package.json
   - src/web/components/SideNavigation.tsx
   - src/test/web-docs-file-icons.test.tsx
+  - bun.nix
 type: enhancement
 ordinal: 415000
 ---
@@ -45,6 +46,12 @@ Browser 文档树中的 Markdown 和附件使用相同图标，浏览混合目�
 <!-- SECTION:PLAN:BEGIN -->
 移入已验证的图标补丁：复用文件识别结果，仅改变文档树行的图标，并保留专项回归测试。
 <!-- SECTION:PLAN:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+发布前按仓库命令重新生成 bun.nix，补齐 bun.lock 新增的 lucide-react 固定版本和摘要；不改产品行为。
+<!-- SECTION:NOTES:END -->
 
 ## Final Summary
 
